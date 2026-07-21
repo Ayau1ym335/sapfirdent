@@ -1,0 +1,3352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sapfir Dent — Стоматологическая клиника в Астане</title>
+  <meta name="description"
+    content="Sapfir Dent — стоматологическая клиника в Астане. Терапия, имплантация, ортодонтия, хирургия и протезирование. Рейтинг 4.9 на 2ГИС. Проспект Туран, 55.">
+  <meta name="keywords"
+    content="Sapfir Dent, стоматология Астана, стоматологическая клиника Астана, отбеливание зубов, импланты, брекеты, лечение зубов Астана">
+  <meta property="og:title" content="Sapfir Dent — Стоматологическая клиника в Астане">
+  <meta property="og:description"
+    content="Профессиональная стоматология с индивидуальным подходом. Запишитесь на прием сегодня.">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="круг.png">
+  <style>
+    :root {
+      --primary: #2E8FCF;
+      --primary-dark: #1B5E8C;
+      --primary-light: #7FD4E8;
+      --primary-xlight: rgba(46, 143, 207, 0.1);
+      --accent: #7FD4E8;
+      --accent-dark: #2E8FCF;
+      --accent-light: rgba(127, 212, 232, 0.15);
+      --bg: #0F1114;
+      --bg-section: #1A1D21;
+      --card: #1A1D21;
+      --text: #B8BCC2;
+      --text-muted: #7A7F87;
+      --text-light: #7A7F87;
+      --border: #2A2E33;
+      --border-blue: rgba(46, 143, 207, 0.18);
+      --header-bg: rgba(15, 17, 20, 0.94);
+      --dark: #0F1114;
+      --dark-soft: #1A1D21;
+      --white: #FFFFFF;
+      --gradient-hero: linear-gradient(135deg, #0F1114 0%, #1A1D21 55%, #0F1114 100%);
+      --gradient-accent: linear-gradient(135deg, #2E8FCF 0%, #1B5E8C 100%);
+      --gradient-cta: linear-gradient(135deg, #2E8FCF 0%, #1B5E8C 100%);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.25);
+      --shadow-hover: 0 16px 48px rgba(46, 143, 207, 0.2);
+      --shadow-accent: 0 8px 32px rgba(46, 143, 207, 0.35);
+      --container: 1200px;
+      --section-v: 96px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .section {
+      padding: var(--section-v) 0;
+    }
+
+    .section-soft {
+      background: var(--bg-section);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 2px;
+      background: var(--gradient-accent);
+      border-radius: 2px;
+    }
+
+    .hero .eyebrow,
+    .cta-band .eyebrow,
+    .contacts-info .eyebrow {
+      color: var(--accent);
+    }
+
+    .hero .eyebrow::before,
+    .cta-band .eyebrow::before,
+    .contacts-info .eyebrow::before {
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-size: clamp(28px, 3.8vw, 44px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .section-title.white {
+      color: var(--white);
+    }
+
+    .hero .section-title,
+    .cta-band .section-title {
+      color: var(--white);
+    }
+
+    .contacts-info .section-title {
+      color: var(--white);
+    }
+
+    .section-subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 540px;
+      line-height: 1.7;
+    }
+
+    .section-subtitle.white {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .section-head {
+      text-align: center;
+    }
+
+    .section-head .section-subtitle {
+      margin: 0 auto 48px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 30px;
+      border-radius: 100px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: all .22s ease;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: var(--gradient-accent);
+      color: #fff;
+      box-shadow: var(--shadow-accent);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 40px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.32);
+    }
+
+    .btn-outline-white:hover {
+      border-color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-blue {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--border-blue);
+    }
+
+    .btn-outline-blue:hover {
+      border-color: var(--primary);
+      background: var(--primary-xlight);
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #fff;
+    }
+
+    .btn-dark:hover {
+      background: var(--dark-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--dark);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+    }
+
+    .btn-white:hover {
+      background: #EFF6FF;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+
+    .btn-white-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-white-outline:hover {
+      border-color: var(--white);
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+
+
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--header-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      transition: background .3s;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--gradient-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.4);
+    }
+
+    .logo-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .logo-icon-img {
+      background: #000;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .logo-text {
+      line-height: 1.2;
+    }
+
+    .logo-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: .01em;
+    }
+
+    .logo-sub {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.4);
+      font-weight: 500;
+      letter-spacing: .04em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav a {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.65);
+      transition: color .2s;
+      letter-spacing: .01em;
+      position: relative;
+    }
+
+    .nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gradient-accent);
+      border-radius: 2px;
+      transform: scaleX(0);
+      transition: transform .2s;
+    }
+
+    .nav a:hover {
+      color: var(--white);
+    }
+
+    .nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-phone {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.85);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: color .2s;
+    }
+
+    .header-phone:hover {
+      color: var(--white);
+    }
+
+    .header-cta-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 100px;
+      background: var(--gradient-accent);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: all .2s;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+    }
+
+    .header-cta-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.45);
+    }
+
+    .header-cta-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .burger {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .burger svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .nav-drawer {
+      display: none;
+      position: fixed;
+      top: 76px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--dark);
+      z-index: 999;
+      flex-direction: column;
+      padding: 40px 28px;
+      gap: 8px;
+      transform: translateX(-100%);
+      transition: transform .3s ease;
+    }
+
+    .nav-drawer.open {
+      transform: translateX(0);
+    }
+
+    .nav-drawer a {
+      font-size: 22px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.75);
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      transition: color .2s;
+    }
+
+    .nav-drawer a:hover {
+      color: var(--white);
+    }
+
+    .nav-drawer .btn {
+      margin-top: 24px;
+      width: 100%;
+      justify-content: center;
+    }
+
+
+
+    .hero {
+      min-height: 100svh;
+      padding: 120px 0 80px;
+      background: var(--gradient-hero);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-orb-1 {
+      position: absolute;
+      top: -15%;
+      right: -8%;
+      width: 720px;
+      height: 720px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.28) 0%, transparent 65%);
+      pointer-events: none;
+      animation: floatOrb 8s ease-in-out infinite;
+    }
+
+    .hero-orb-2 {
+      position: absolute;
+      bottom: -25%;
+      left: -8%;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.2) 0%, transparent 65%);
+      pointer-events: none;
+      animation: floatOrb 10s ease-in-out infinite reverse;
+    }
+
+    @keyframes floatOrb {
+
+      0%,
+      100% {
+        transform: translateY(0) scale(1);
+      }
+
+      50% {
+        transform: translateY(-40px) scale(1.05);
+      }
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .hero-label-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 10px var(--accent);
+      }
+
+      50% {
+        opacity: .6;
+        transform: scale(1.5);
+        box-shadow: 0 0 22px var(--accent);
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 5vw, 62px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      background: var(--gradient-accent);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-desc {
+      font-size: 17px;
+      color: rgba(255, 255, 255, 0.55);
+      line-height: 1.75;
+      max-width: 440px;
+      margin-bottom: 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .hero-trust-row {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-top: 36px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-trust-item svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .hero-trust-item span {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.5);
+      font-weight: 500;
+    }
+
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-photo-main {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      position: relative;
+      background: linear-gradient(135deg, #1E3A5F 0%, #0F172A 100%);
+    }
+
+    .hero-photo-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-main::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(6, 182, 212, 0.22);
+      border-radius: var(--radius-xl);
+      z-index: 2;
+    }
+
+    .hero-photo-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: linear-gradient(135deg, #1a3a5c, #0c1e2e);
+    }
+
+    .hero-photo-placeholder svg {
+      width: 80px;
+      height: 80px;
+      color: rgba(6, 182, 212, 0.3);
+    }
+
+    .hero-photo-placeholder span {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.2);
+      font-weight: 600;
+    }
+
+    .hero-stat-card {
+      position: absolute;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(6, 182, 212, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 18px 22px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-stat-card.card-1 {
+      bottom: 28px;
+      left: -36px;
+    }
+
+    .hero-stat-card.card-2 {
+      top: 36px;
+      right: -32px;
+    }
+
+    .stat-num {
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+      background: var(--gradient-accent);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .hero-ring {
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 2px solid rgba(6, 182, 212, 0.14);
+    }
+
+    .hero-ring::after {
+      content: '';
+      position: absolute;
+      inset: 20px;
+      border-radius: 50%;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+    }
+
+
+    .stats-bar {
+      background: var(--dark);
+      padding: 40px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .stats-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 0 28px;
+      border-right: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .stat-item:last-child {
+      border-right: none;
+    }
+
+    .stat-item-num {
+      font-size: clamp(28px, 3.5vw, 40px);
+      font-weight: 900;
+      line-height: 1;
+      background: var(--gradient-accent);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 6px;
+    }
+
+    .stat-item-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.4);
+      font-weight: 500;
+    }
+
+
+
+    .services-tabs-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    .stab {
+      padding: 10px 22px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      transition: all .2s;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .stab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .stab.active {
+      background: var(--gradient-accent);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+    }
+
+    .services-panel {
+      display: none;
+    }
+
+    .services-panel.active {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .srv-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: all .25s;
+      cursor: default;
+    }
+
+    .srv-card:hover {
+      border-color: var(--border-blue);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-3px);
+    }
+
+    .srv-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      background: var(--primary-xlight);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .2s;
+    }
+
+    .srv-card:hover .srv-icon {
+      background: var(--gradient-accent);
+    }
+
+    .srv-icon svg {
+      width: 22px;
+      height: 22px;
+      color: var(--primary);
+      transition: color .2s;
+    }
+
+    .srv-card:hover .srv-icon svg {
+      color: #fff;
+    }
+
+    .srv-body {
+      flex: 1;
+    }
+
+    .srv-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .srv-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .srv-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .services-cta {
+      margin-top: 36px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .services-note {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .promo-card {
+      position: relative;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 40px 36px;
+      overflow: hidden;
+      transition: all .25s;
+    }
+
+    .promo-card:hover {
+      border-color: var(--border-blue);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+    }
+
+    .promo-card-discount {
+      background: linear-gradient(160deg, rgba(46, 143, 207, 0.09), var(--card) 55%);
+    }
+
+    .promo-badge {
+      position: absolute;
+      top: 32px;
+      right: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 68px;
+      height: 68px;
+      padding: 0 12px;
+      border-radius: 100px;
+      background: var(--gradient-accent);
+      color: #fff;
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: -.02em;
+      box-shadow: var(--shadow-accent);
+    }
+
+    .promo-badge-alt {
+      background: var(--dark);
+      border: 1.5px solid var(--border-blue);
+      color: var(--accent);
+      box-shadow: none;
+      font-size: 16px;
+    }
+
+    .promo-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--white);
+      margin: 0 96px 14px 0;
+      line-height: 1.28;
+    }
+
+    .promo-desc {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.65;
+      margin-bottom: 14px;
+    }
+
+    .promo-desc strong,
+    .promo-note strong {
+      color: var(--white);
+    }
+
+    .promo-note {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .promo-points {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .promo-points li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .promo-points li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .promo-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .promo-steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .promo-step-num {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary-xlight);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .promo-fine {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      padding: 14px 16px;
+      background: var(--bg-section);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 32px 28px;
+      position: relative;
+      overflow: hidden;
+      transition: all .3s;
+    }
+
+    .feature-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s;
+    }
+
+    .feature-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--border-blue);
+    }
+
+    .feature-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--primary-xlight);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .feature-icon svg {
+      width: 26px;
+      height: 26px;
+      color: var(--primary);
+    }
+
+    .feature-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+
+
+    .doctors-wrap {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .doctors-track {
+      display: flex;
+      gap: 24px;
+      transition: transform .4s cubic-bezier(.25, .46, .45, .94);
+    }
+
+    .doctor-card {
+      flex: 0 0 340px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      transition: box-shadow .25s, transform .25s, border-color .25s;
+    }
+
+    .doctor-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--border-blue);
+    }
+
+    .doctor-photo {
+      aspect-ratio: 3/3.5;
+      overflow: hidden;
+      position: relative;
+      background: var(--bg-section);
+    }
+
+    .doctor-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .doctor-photo-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);
+    }
+
+    .doctor-photo-placeholder svg {
+      width: 64px;
+      height: 64px;
+      color: rgba(37, 99, 235, 0.25);
+    }
+
+    .doctor-photo-placeholder span {
+      font-size: 13px;
+      color: rgba(37, 99, 235, 0.4);
+      font-weight: 600;
+    }
+
+    .doctor-info {
+      padding: 22px 24px 24px;
+    }
+
+    .doctor-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-xlight);
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 10px;
+    }
+
+    .doctor-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 4px;
+      letter-spacing: -0.01em;
+    }
+
+    .doctor-spec {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .doctor-facts {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .dfact {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .dfact svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .dfact-star svg {
+      color: #FBBF24;
+      fill: #FBBF24;
+    }
+
+    .dfact-check svg {
+      color: var(--accent);
+    }
+
+    .doctors-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 36px;
+    }
+
+    .dnav-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all .2s;
+    }
+
+    .dnav-btn:hover {
+      background: var(--gradient-accent);
+      border-color: transparent;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+    }
+
+    .dnav-btn:hover svg {
+      color: #fff;
+    }
+
+    .dnav-btn svg {
+      width: 18px;
+      height: 18px;
+      color: var(--text-muted);
+      transition: color .2s;
+    }
+
+    .dnav-dots {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .dnav-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--border);
+      cursor: pointer;
+      transition: all .2s;
+    }
+
+    .dnav-dot.active {
+      background: var(--gradient-accent);
+      width: 24px;
+      border-radius: 4px;
+    }
+
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--card);
+      border-radius: var(--radius-xl);
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 36px;
+      box-shadow: 0 24px 80px rgba(15, 23, 42, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .modal-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--bg-section);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s;
+    }
+
+    .modal-close:hover {
+      background: var(--border);
+    }
+
+    .modal-close svg {
+      width: 18px;
+      height: 18px;
+      color: var(--text-muted);
+    }
+
+    .doctor-list-edit {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .doctor-edit-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--bg-section);
+      border-radius: var(--radius-md);
+    }
+
+    .doctor-edit-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--gradient-accent);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .doctor-edit-fields {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .doctor-edit-fields input {
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--card);
+      outline: none;
+      width: 100%;
+      transition: border-color .2s;
+    }
+
+    .doctor-edit-fields input:focus {
+      border-color: var(--primary);
+    }
+
+    .doctor-del {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(220, 38, 38, 0.08);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background .2s;
+    }
+
+    .doctor-del:hover {
+      background: rgba(220, 38, 38, 0.15);
+    }
+
+    .doctor-del svg {
+      width: 15px;
+      height: 15px;
+      color: #dc2626;
+    }
+
+    .btn-add-doctor {
+      width: 100%;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      border: 1.5px dashed var(--border);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all .2s;
+      background: transparent;
+      margin-bottom: 24px;
+    }
+
+    .btn-add-doctor:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-add-doctor svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .modal-actions .btn {
+      flex: 1;
+      justify-content: center;
+    }
+
+
+
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 260px 260px;
+      gap: 12px;
+    }
+
+    .gal-item {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gal-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .45s ease;
+    }
+
+    .gal-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gal-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 30%, rgba(15, 23, 42, 0.8) 100%);
+      opacity: 0;
+      transition: opacity .32s ease;
+      display: flex;
+      align-items: flex-end;
+      padding: 18px;
+    }
+
+    .gal-item:hover .gal-overlay {
+      opacity: 1;
+    }
+
+    .gal-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .gal-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #EFF6FF, #E0F2FE);
+    }
+
+    .gal-placeholder svg {
+      width: 48px;
+      height: 48px;
+      color: rgba(37, 99, 235, 0.25);
+    }
+
+    .gal-placeholder span {
+      font-size: 13px;
+      color: rgba(37, 99, 235, 0.4);
+      font-weight: 600;
+    }
+
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .ba-slider {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/3;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: ew-resize;
+      user-select: none;
+      touch-action: pan-y;
+      background: var(--bg-section);
+      border: 1.5px solid var(--border);
+    }
+
+    .ba-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      -webkit-user-drag: none;
+      display: block;
+    }
+
+    .ba-before {
+      clip-path: inset(0 50% 0 0);
+    }
+
+    .ba-tag {
+      position: absolute;
+      top: 14px;
+      z-index: 2;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #fff;
+      background: rgba(15, 17, 20, 0.55);
+      backdrop-filter: blur(4px);
+      padding: 5px 12px;
+      border-radius: 100px;
+    }
+
+    .ba-tag-before {
+      left: 14px;
+    }
+
+    .ba-tag-after {
+      right: 14px;
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: #fff;
+      transform: translateX(-50%);
+      z-index: 3;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+      pointer-events: none;
+    }
+
+    .ba-handle-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      color: var(--primary-dark);
+      transition: transform .18s ease;
+    }
+
+    .ba-handle-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .ba-slider.dragging .ba-handle-btn {
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    .ba-caption {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+
+
+    .cta-band {
+      background: var(--gradient-cta);
+      padding: 80px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-band::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 900px;
+      height: 250px;
+      background: radial-gradient(ellipse, rgba(255, 255, 255, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-band::after {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: rgba(6, 182, 212, 0.15);
+      pointer-events: none;
+    }
+
+    .cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-text p {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .cta-text h2 {
+      font-size: clamp(24px, 3vw, 40px);
+      color: var(--white);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: box-shadow .25s, transform .25s, border-color .25s;
+      position: relative;
+    }
+
+    .review-card::before {
+      content: '"';
+      position: absolute;
+      top: 16px;
+      right: 24px;
+      font-size: 72px;
+      font-weight: 900;
+      color: var(--primary-xlight);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .review-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-3px);
+      border-color: var(--border-blue);
+    }
+
+    .review-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 14px;
+    }
+
+    .review-stars svg {
+      width: 16px;
+      height: 16px;
+      color: #FBBF24;
+      fill: #FBBF24;
+    }
+
+    .review-text {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gradient-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .review-date {
+      font-size: 12px;
+      color: var(--text-light);
+    }
+
+    .review-source {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-light);
+      margin-top: 2px;
+    }
+
+
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 0;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(37, 99, 235, 0.15);
+      border: 1.5px solid var(--border-blue);
+    }
+
+    .contacts-info {
+      background: linear-gradient(160deg, #1D4ED8 0%, #0F172A 100%);
+      padding: 52px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contacts-info::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      background: rgba(6, 182, 212, 0.12);
+      pointer-events: none;
+    }
+
+    .contacts-info .section-title {
+      color: var(--white);
+      font-size: clamp(22px, 2.8vw, 32px);
+    }
+
+    .contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      background: rgba(6, 182, 212, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(6, 182, 212, 0.2);
+    }
+
+    .contact-icon svg {
+      width: 20px;
+      height: 20px;
+      color: var(--accent);
+    }
+
+    .contact-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 600;
+    }
+
+    .contact-val a {
+      color: rgba(255, 255, 255, 0.9);
+      transition: color .2s;
+    }
+
+    .contact-val a:hover {
+      color: var(--accent);
+    }
+
+    .contacts-social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .soc-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .2s;
+    }
+
+    .soc-btn:hover {
+      background: rgba(6, 182, 212, 0.2);
+      border-color: rgba(6, 182, 212, 0.3);
+    }
+
+    .soc-btn svg {
+      width: 18px;
+      height: 18px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .contacts-cta-btn {
+      margin-top: auto;
+    }
+
+    .contacts-map {
+      min-height: 420px;
+      position: relative;
+    }
+
+    .contacts-map iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .contacts-map-placeholder {
+      width: 100%;
+      height: 100%;
+      background: var(--bg-section);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .contacts-map-placeholder svg {
+      width: 52px;
+      height: 52px;
+      color: var(--primary);
+      opacity: .3;
+    }
+
+    .contacts-map-placeholder p {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .contacts-map-placeholder span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .map-open-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 100px;
+      background: var(--gradient-accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      transition: all .2s;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+    }
+
+    .map-open-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+    }
+
+    .map-open-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+
+
+    .footer {
+      background: var(--dark);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 48px 0 36px;
+    }
+
+    .footer-inner-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      margin-bottom: 28px;
+    }
+
+    .footer-brand {
+      max-width: 280px;
+    }
+
+    .footer-brand .logo {
+      margin-bottom: 14px;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.35);
+      line-height: 1.65;
+    }
+
+    .footer-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.5);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col ul a {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.4);
+      transition: color .2s;
+    }
+
+    .footer-col ul a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    .footer-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    .footer-badge svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+    }
+
+
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 998;
+      background: rgba(15, 23, 42, 0.97);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 12px 16px;
+    }
+
+    .mobile-cta .btn {
+      width: 100%;
+      justify-content: center;
+      padding: 16px;
+    }
+
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+    @media(max-width:1024px) {
+      :root {
+        --section-v: 72px;
+      }
+
+      .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 56px;
+      }
+
+      .hero-visual {
+        max-width: 420px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .hero-stat-card.card-1 {
+        left: -12px;
+        bottom: -16px;
+      }
+
+      .hero-stat-card.card-2 {
+        right: -8px;
+      }
+
+      .stats-inner {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-mosaic {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px 200px;
+      }
+
+      .ba-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contacts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contacts-map {
+        min-height: 300px;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .header-phone {
+        display: none;
+      }
+
+      .burger {
+        display: flex;
+      }
+
+      .mobile-cta {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 76px;
+      }
+    }
+
+    @media(max-width:768px) {
+      .hero {
+        padding: 100px 0 64px;
+      }
+
+      .services-panel.active {
+        grid-template-columns: 1fr;
+      }
+
+      .promo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ba-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contacts-info {
+        padding: 36px 28px;
+      }
+
+      .cta-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .cta-actions {
+        justify-content: center;
+      }
+
+      .footer-inner-top {
+        flex-direction: column;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .doctor-card {
+        flex: 0 0 calc(100vw - 56px);
+      }
+    }
+
+    @media(max-width:480px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .gallery-mosaic {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+
+      .gal-item.span-col {
+        grid-column: 1;
+        grid-row: auto;
+        height: 240px;
+      }
+
+      .gal-item {
+        height: 180px;
+      }
+
+      .hero-trust-row {
+        gap: 14px;
+      }
+
+      .stats-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .stat-item {
+        padding: 0 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon logo-icon-img">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="Sapfir Dent" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">SAPFIR DENT</span>
+          <span class="logo-sub">Стоматология в Астане</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#payment">Оплата</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-right">
+        <a href="https://wa.me/77757823016" class="header-phone" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px;color:#06B6D4">
+            <path
+              d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.14c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.66-.6-2.92-1.26-4.83-4.19-4.98-4.38-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.63-.14.26.09 1.64.77 1.92.91.28.15.47.22.53.34.07.13.07.72-.17 1.4z" />
+          </svg>
+          +7 776 164 09 19
+        </a>
+        <a href="#contacts" class="header-cta-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          Записаться на прием
+        </a>
+        <button class="burger" id="burgerBtn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 6H21M3 12H21M3 18H21" stroke="white" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-drawer" id="navDrawer">
+    <a href="#services" onclick="closeDrawer()">Услуги</a>
+    <a href="#doctors" onclick="closeDrawer()">Наши врачи</a>
+    <a href="#reviews" onclick="closeDrawer()">Отзывы</a>
+    <a href="#payment" onclick="closeDrawer()">Способы оплаты</a>
+    <a href="#contacts" onclick="closeDrawer()">Контакты</a>
+    <a href="#contacts" onclick="closeDrawer()" class="btn btn-primary" style="margin-top:24px;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+      Записаться на прием
+    </a>
+  </nav>
+
+
+  <section class="hero" id="hero">
+    <div class="hero-orb-1"></div>
+    <div class="hero-orb-2"></div>
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <div class="hero-label">
+          <span class="hero-label-dot"></span>
+          Стоматология в Астане
+        </div>
+        <h1>Ваша улыбка &mdash;<br>Наша <em>лучшая работа</em></h1>
+        <p class="hero-desc">
+          Sapfir Dent — стоматологическая клиника полного цикла в Астане. Терапия, хирургия, имплантация, ортодонтия и
+          протезирование. Опытная команда врачей, современное оборудование и комфортное лечение для взрослых и детей.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/77757823016" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Записаться на прием
+          </a>
+          <a href="#services" class="btn btn-outline-white">Смотреть услуги</a>
+        </div>
+        <div class="hero-trust-row">
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" style="fill:#FBBF24;">
+              <path d="M12 2L14.9 8.3L22 9L16.5 13.6L18.2 20.6L12 16.9L5.8 20.6L7.5 13.6L2 9L9.1 8.3L12 2Z" />
+            </svg>
+            <span>4.9 &middot; 489 оценок на 2ГИС</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Лицензированная клиника</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12,6 12,12 16,14" />
+            </svg>
+            <span>Пн&ndash;Сб: 10:00&ndash;20:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <div class="hero-photo-main">
+          <img src="building.png" alt="Клиника Sapfir Dent">
+        </div>
+        <div class="hero-stat-card card-1">
+          <div class="stat-num">8+</div>
+          <div class="stat-label">специалистов в команде</div>
+        </div>
+        <div class="hero-stat-card card-2">
+          <div class="stat-num">4.9&#9733;</div>
+          <div class="stat-label">489 оценок на 2ГИС</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="promo">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Акции</span>
+        <h2 class="section-title">Специальные предложения</h2>
+        <p class="section-subtitle">Выгодные условия для тех, кто заботится о зубах заранее.</p>
+      </div>
+      <div class="promo-grid fade-up">
+        <div class="promo-card promo-card-discount">
+          <span class="promo-badge">-50%</span>
+          <h3 class="promo-title">Скидка на лечение и удаление</h3>
+          <p class="promo-desc">
+            <strong>-50%</strong> на <strong>лечение кариеса</strong> и <strong>удаление зубов</strong> при записи на
+            приём <strong>до 12:00</strong> в будние дни.
+          </p>
+          <ul class="promo-points">
+            <li>Пн&ndash;Пт, приём с открытия до 12:00</li>
+            <li>Действует на лечение кариеса и удаление зубов</li>
+            <li>Количество мест на утро ограничено</li>
+          </ul>
+          <a href="https://wa.me/77757823016" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Записаться на акцию
+          </a>
+        </div>
+        <div class="promo-card promo-card-program">
+          <span class="promo-badge promo-badge-alt">6/12</span>
+          <h3 class="promo-title">Программа заботы 6/12</h3>
+          <p class="promo-desc">Как пожизненно экономить <strong>14 000 ₸</strong> на профессиональной чистке зубов?</p>
+          <ol class="promo-steps">
+            <li><span class="promo-step-num">1</span> Первая профчистка &mdash; <strong>35 000 ₸</strong></li>
+            <li><span class="promo-step-num">2</span> Следующий визит &mdash; ровно через <strong>6 месяцев</strong>
+            </li>
+            <li><span class="promo-step-num">3</span> Все последующие чистки &mdash; всего <strong>21 000 ₸</strong>
+            </li>
+          </ol>
+          <p class="promo-fine">Правило одно: интервал между визитами &mdash; не более 6 месяцев + 2 недели на
+            форс-мажоры. Держите график &mdash; и цена 21 000 ₸ закрепляется за вами навсегда. Ваша выгода &mdash; 14
+            000 ₸ с каждой процедуры.</p>
+          <a href="https://wa.me/77757823016" class="btn btn-outline-blue" target="_blank" rel="noopener">Узнать
+            подробнее</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="stats-bar">
+    <div class="container stats-inner">
+      <div class="stat-item">
+        <div class="stat-item-num">15+</div>
+        <div class="stat-item-label">Лет опыта врачей</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num">8</div>
+        <div class="stat-item-label">Специалистов в команде</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num">489</div>
+        <div class="stat-item-label">Оценок на 2ГИС</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num">4.9&#9733;</div>
+        <div class="stat-item-label">Средний рейтинг</div>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="section section-soft" id="services">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Услуги</span>
+        <h2 class="section-title">Полный спектр<br>стоматологических услуг</h2>
+        <p class="section-subtitle">Точная стоимость определяется индивидуально после консультации врача.</p>
+      </div>
+      <div class="services-tabs-row fade-up">
+        <button class="stab active" data-tab="hygiene">Гигиена</button>
+        <button class="stab" data-tab="therapy">Терапия</button>
+        <button class="stab" data-tab="surgery">Хирургия</button>
+        <button class="stab" data-tab="ortho">Ортодонтия</button>
+        <button class="stab" data-tab="prosthetics">Протезирование</button>
+        <button class="stab" data-tab="aesthetic">Эстетика</button>
+      </div>
+
+      <div class="services-panel active" id="tab-hygiene">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8 12.5l2.5 2.5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Профессиональная чистка (Ультразвук + Air Flow)</span></div>
+            <p class="srv-desc">Полное удаление зубного камня и налета, полировка эмали — за один визит</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 21c-4.5-3.5-8-7-8-11a8 8 0 0116 0c0 4-3.5 7.5-8 11z" stroke="currentColor" stroke-width="1.7"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Лечение десен (Гингивит, Пародонтит)</span></div>
+            <p class="srv-desc">Комплексная пародонтологическая терапия, устранение кровоточивости и воспаления</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.7" />
+              <path d="M16 6V5a4 4 0 00-8 0v1" stroke="currentColor" stroke-width="1.7" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Набор для домашнего ухода и консультация</span></div>
+            <p class="srv-desc">Профессиональные средства и индивидуальный план ухода за полостью рта</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" stroke="currentColor"
+                stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Реминерализующая терапия</span></div>
+            <p class="srv-desc">Восстановление минерального состава эмали, профилактика кариеса</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-panel" id="tab-therapy">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 3C8 3 5 5.5 5 9.5c0 2 .5 3 .5 5.5C5.5 17.5 6 22 7.5 22c1 0 1-4 2-4s1 4 2.5 4c1.5 0 1.5-4 2.5-4s1 4 2 4c1.5 0 2-4.5 2-7 0-2.5.5-3.5.5-5.5C19 5.5 16 3 12 3z"
+                stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Лечение кариеса</span></div>
+            <p class="srv-desc">Современные светоотверждаемые пломбы, анестезия, безболезненное лечение</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v18M7 7h10M7 17h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Реставрация зубов</span></div>
+            <p class="srv-desc">Восстановление формы и цвета зуба композитными материалами</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+              <path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Лечение пульпита</span></div>
+            <p class="srv-desc">Эндодонтическое лечение корневых каналов, снятие острой боли</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Лечение периодонтита</span></div>
+            <p class="srv-desc">Очистка и пломбировка корневых каналов, устранение воспаления у корня</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-panel" id="tab-surgery">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Удаление зуба</span></div>
+            <p class="srv-desc">Простое и сложное удаление, включая зубы мудрости</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2v20M7 7h10M5 17h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Имплантация зубов</span></div>
+            <p class="srv-desc">Установка имплантов премиум-класса с гарантированной остеоинтеграцией</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-panel" id="tab-ortho">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="8" width="16" height="8" rx="2" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8 8V6a2 2 0 014 0v2M16 8V6a2 2 0 014 0" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Классические брекеты</span></div>
+            <p class="srv-desc">Металлические, керамические или сапфировые брекеты для идеального выравнивания</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M6 8h12M6 12h12M6 16h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Самолигирующие брекеты</span></div>
+            <p class="srv-desc">Высокотехнологичная самолигирующая система для ускоренного лечения</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3c-4.5 0-7 2.5-7 6 0 2 .5 3 .5 5.5C5.5 17.5 6 22 7.5 22" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" />
+              <path d="M12 3c4.5 0 7 2.5 7 6 0 2-.5 3-.5 5.5C18.5 17.5 18 22 16.5 22" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Прозрачные элайнеры</span></div>
+            <p class="srv-desc">Съемные прозрачные капы для комфортного выравнивания зубов</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z" fill="currentColor" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Ретейнеры</span></div>
+            <p class="srv-desc">Закрепление результата после брекетов — съемные и несъемные варианты</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-panel" id="tab-prosthetics">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <rect x="5" y="7" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8 7V5a2 2 0 014 0v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Циркониевая коронка</span></div>
+            <p class="srv-desc">Прочные и эстетичные безметалловые коронки из диоксида циркония</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L3 9v12h6v-7h6v7h6V9L12 3z" stroke="currentColor" stroke-width="1.7"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Металлокерамическая коронка</span></div>
+            <p class="srv-desc">Надежные металлокерамические коронки по доступной цене</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Гибкий протез</span></div>
+            <p class="srv-desc">Эластичный съемный протез без металлических кламмеров</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L15 8H21L16 12L18 18L12 14L6 18L8 12L3 8H9L12 2Z" stroke="currentColor" stroke-width="1.6"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Всё на 4 / Всё на 6</span></div>
+            <p class="srv-desc">Полное восстановление зубного ряда на 4 или 6 имплантах</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-panel" id="tab-aesthetic">
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L14.9 8.3L22 9L16.5 13.6L18.2 20.6L12 16.9L5.8 20.6L7.5 13.6L2 9L9.1 8.3L12 2Z"
+                stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Виниры</span></div>
+            <p class="srv-desc">Керамические и композитные виниры — идеальная улыбка без брекетов</p>
+          </div>
+        </div>
+        <div class="srv-card"><span class="srv-icon"><svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8 12.5l2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></span>
+          <div class="srv-body">
+            <div class="srv-row"><span class="srv-name">Отбеливание зубов</span></div>
+            <p class="srv-desc">Профессиональное клиническое отбеливание — до 8 тонов за один визит</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-cta fade-up">
+        <a href="#contacts" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          Записаться на консультацию
+        </a>
+        <span class="services-note">Мы подтвердим вашу запись в течение 10 минут</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section-soft" id="before-after">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Наши работы</span>
+        <h2 class="section-title">Результаты до и после</h2>
+      </div>
+      <div class="ba-grid fade-up" id="baGrid"></div>
+    </div>
+  </section>
+
+
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Почему выбирают нас</span>
+        <h2 class="section-title">Стандарты качества,<br>которым можно доверять</h2>
+        <p class="section-subtitle">Мы сочетаем медицинское совершенство с заботой о пациенте при каждом визите.</p>
+      </div>
+      <div class="features-grid fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg></div>
+          <div class="feature-title">Лечение без боли</div>
+          <div class="feature-desc">Современные протоколы анестезии и бережные методики обеспечивают комфорт для каждого
+            пациента, включая детей.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path
+                d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+            </svg></div>
+          <div class="feature-title">Международные стандарты</div>
+          <div class="feature-desc">Мы используем стерильные инструменты и строго соблюдаем санитарные нормы. Каждый
+            инструмент проходит полную стерилизацию.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg></div>
+          <div class="feature-title">Гарантия качества</div>
+          <div class="feature-desc">Все процедуры сопровождаются письменной гарантией. Мы отвечаем за свою работу и
+            предоставляем бесплатные осмотры.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg></div>
+          <div class="feature-title">Удобное расписание</div>
+          <div class="feature-desc">Запись онлайн или по телефону. Доступны вечерние часы и выходные. Мы ценим ваше
+            время и принимаем без очередей.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+              <circle cx="9" cy="7" r="4" />
+            </svg></div>
+          <div class="feature-title">Опытные специалисты</div>
+          <div class="feature-desc">Наши врачи имеют сертификаты и регулярно посещают международные конференции, чтобы
+            быть в курсе передовых технологий.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg></div>
+          <div class="feature-title">Подход к детям</div>
+          <div class="feature-desc">Теплая и дружелюбная атмосфера, созданная для того, чтобы маленькие пациенты
+            чувствовали себя в безопасности и комфорте.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section-soft" id="doctors">
+    <div class="container">
+      <div
+        style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:48px;"
+        class="fade-up">
+        <div>
+          <span class="eyebrow">Наша команда</span>
+          <h2 class="section-title" style="margin-bottom:0;">Опытные специалисты,<br>которым можно доверять</h2>
+        </div>
+      </div>
+      <div class="doctors-wrap">
+        <div class="doctors-track" id="doctorsTrack"></div>
+      </div>
+      <div class="doctors-nav">
+        <button class="dnav-btn" id="prevDoc" aria-label="Previous">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="dnav-dots" id="doctorDots"></div>
+        <button class="dnav-btn" id="nextDoc" aria-label="Next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Наша клиника</span>
+        <h2 class="section-title">Современное оборудование<br>&amp; Стерильность</h2>
+        <p class="section-subtitle">Оснащение по международным стандартам — каждый инструмент проходит полную
+          стерилизацию перед приемом.</p>
+      </div>
+      <div class="gallery-mosaic fade-up">
+        <div class="gal-item">
+          <img src="image.png" alt="Главный кабинет">
+          <div class="gal-overlay"><span class="gal-label">Главный кабинет</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="res.jpg" alt="Результаты пациентов">
+          <div class="gal-overlay"><span class="gal-label">Результаты пациентов</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="process.png" alt="Процесс">
+          <div class="gal-overlay"><span class="gal-label">Процесс</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="interier.png" alt="Современный интерьер">
+          <div class="gal-overlay"><span class="gal-label">Современный интерьер</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <p>Онлайн запись</p>
+        <h2>Запишитесь сегодня &mdash;<br>Приходите завтра</h2>
+      </div>
+      <div class="cta-actions">
+        <a href="https://wa.me/77761640919" class="btn btn-white" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          Записаться на прием
+        </a>
+        <a href="https://wa.me/77761640919" class="btn btn-white-outline" target="_blank" rel="noopener">+7 776 164 09
+          19</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Отзывы пациентов</span>
+        <h2 class="section-title">Нам доверяют<br>тысячи пациентов</h2>
+        <p class="section-subtitle">Рейтинг 4.9 на основе 489 оценок на 2ГИС</p>
+      </div>
+      <div class="reviews-grid fade-up">
+        <div class="review-card">
+          <div class="review-stars"><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg></div>
+          <p class="review-text">Хочу выразить огромную благодарность Алмасу Алибековичу за высокой профессионализм,
+            внимательное отношение и качественное лечение. На приёме всё было подробно объяснено, врач работал аккуратно
+            и бережно, благодаря чему процедура прошла комфортно и без стресса. Очень приятно, когда специалист
+            относится к пациенту с заботой и ответственностью. Спасибо за отличную работу! Теперь с уверенностью буду
+            рекомендовать Алмаса Алибековича своим знакомым.</p>
+          <div class="review-author">
+            <div class="review-avatar">А</div>
+            <div>
+              <div class="review-name">Акжибек Н.</div>
+              <div class="review-date review-source">2ГИС &middot; Июль 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars"><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg></div>
+          <p class="review-text">Клиника маааксимально уютная и красивая. Во время лечения чувствуешь себя спокойно и
+            уверенно, потому что врачи подробно объясняют все этапы работы и подходят к каждому случаю индивидуально.
+            Остались только положительные впечатления от качества лечения и сервиса. Желаю клинике дальнейшего развития,
+            благодарных пациентов и успехов всей команде</p>
+          <div class="review-author">
+            <div class="review-avatar">А</div>
+            <div>
+              <div class="review-name">А. Т.</div>
+              <div class="review-date review-source">2ГИС &middot; Июнь 2026 &middot; Частый гость</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars"><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg><svg viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7-6.2-3.7-6.2 3.7 1.7-7L2 9l7.1-.7L12 2z" />
+            </svg></div>
+          <p class="review-text">Отличная стоматологическая клиника. Прекрасный сервис, врачи-проффесионалы, современное
+            оборудование. Благодаря этой клинике перестал бояться посещения стоматолога. С 2021 года при необходимости
+            обращаюсь только сюда. Спасибо вам за вашу работу!!</p>
+          <div class="review-author">
+            <div class="review-avatar">Ю</div>
+            <div>
+              <div class="review-name">Юрий Б.</div>
+              <div class="review-date review-source">2ГИС &middot; Май 2026</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="text-align:center;margin-top:36px;">
+        <a href="https://2gis.kz/astana/search/Sapfir%20Dent" target="_blank" rel="noopener"
+          class="btn btn-outline-blue">
+          <svg viewBox="0 0 24 24" style="fill:#FBBF24;width:16px;height:16px;">
+            <path d="M12 2L14.9 8.3L22 9L16.5 13.6L18.2 20.6L12 16.9L5.8 20.6L7.5 13.6L2 9L9.1 8.3L12 2Z" />
+          </svg>
+          Смотреть все отзывы на 2ГИС
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section-soft" id="payment">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Способы оплаты</span>
+        <h2 class="section-title">Удобная оплата<br>и рассрочка</h2>
+        <p class="section-subtitle">Выбирайте способ оплаты, который вам удобен — включая беспроцентную рассрочку.</p>
+      </div>
+      <div class="features-grid fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="M2 10h20" />
+            </svg></div>
+          <div class="feature-title">Kaspi Red</div>
+          <div class="feature-desc">Оплата картой Kaspi Red прямо в клинике — быстро и без комиссии.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <rect x="4" y="4" width="6" height="6" />
+              <rect x="14" y="4" width="6" height="6" />
+              <rect x="4" y="14" width="6" height="6" />
+              <path d="M14 14h3v3h-3zM20 14v3M17 20h3" />
+            </svg></div>
+          <div class="feature-title">Kaspi QR</div>
+          <div class="feature-desc">Мгновенная оплата по QR-коду через приложение Kaspi.kz.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+            </svg></div>
+          <div class="feature-title">Рассрочка от Halyk Bank</div>
+          <div class="feature-desc">Оформите лечение в рассрочку от Halyk Bank — без переплат, на комфортный срок.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section-soft" id="contacts">
+    <div class="container">
+      <div class="section-head fade-up" style="margin-bottom:48px;">
+        <span class="eyebrow">Где нас найти</span>
+        <h2 class="section-title">Мы всегда на связи</h2>
+      </div>
+      <div class="contacts-grid fade-up">
+        <div class="contacts-info">
+          <div>
+            <span class="eyebrow">Sapfir Dent</span>
+            <h3 class="section-title white" style="font-size:clamp(20px,2.5vw,30px);margin-bottom:8px;">Современное
+              лечение<br>&amp; Забота о зубах</h3>
+          </div>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+                </svg></span>
+              <div>
+                <div class="contact-label">Адреса</div>
+                <div class="contact-val">Проспект Туран, 55<br>Улица Азильхан Нуршаихов, 10, блок 1<br>Астана</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.14c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.66-.6-2.92-1.26-4.83-4.19-4.98-4.38-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.63-.14.26.09 1.64.77 1.92.91.28.15.47.22.53.34.07.13.07.72-.17 1.4z" />
+                </svg></span>
+              <div>
+                <div class="contact-label">WhatsApp</div>
+                <div class="contact-val">
+
+                  <a href="https://wa.me/77761640919" target="_blank" rel="noopener">+7 776 164 09 19</a><br>
+                  <a href="https://wa.me/77757823016" target="_blank" rel="noopener">+7 775 782 30 16</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8" />
+                  <polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg></span>
+              <div>
+                <div class="contact-label">Режим работы</div>
+                <div class="contact-val">Пн&ndash;Сб: 10:00&ndash;20:00<br>Вс: выходной</div>
+              </div>
+            </div>
+          </div>
+          <div class="contacts-social">
+            <a href="https://www.instagram.com/sapfirdent.astana/" class="soc-btn" title="Instagram" target="_blank"
+              rel="noopener"><svg viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke="currentColor" stroke-width="1.8" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" />
+              </svg></a>
+            <a href="https://wa.me/77757823016" class="soc-btn" title="WhatsApp" target="_blank" rel="noopener"><svg
+                viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.14c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.66-.6-2.92-1.26-4.83-4.19-4.98-4.38-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.63-.14.26.09 1.64.77 1.92.91.28.15.47.22.53.34.07.13.07.72-.17 1.4z" />
+              </svg></a>
+            <a href="https://2gis.kz/astana/search/Sapfir%20Dent" class="soc-btn" title="2ГИС" target="_blank"
+              rel="noopener"><svg viewBox="0 0 24 24" fill="none">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+              </svg></a>
+          </div>
+          <div class="contacts-cta-btn">
+            <a href="https://wa.me/77757823016" class="btn btn-white" style="width:100%;justify-content:center;"
+              target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              Записаться на прием
+            </a>
+          </div>
+        </div>
+        <div class="contacts-map">
+          <div class="contacts-map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <p>Sapfir Dent на карте</p>
+            <span>Проспект Туран, 55, Астана</span>
+            <a href="https://2gis.kz/astana/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%A2%D1%83%D1%80%D0%B0%D0%BD%2C%2055"
+              class="map-open-btn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Открыть в 2ГИС
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner-top">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">
+            <span class="logo-icon logo-icon-img"><img
+                src="data:image/jpeg;base64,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"
+                alt="Sapfir Dent" style="width:100%;height:100%;object-fit:cover;border-radius:12px;"></span>
+            <span class="logo-text"><span class="logo-name">SAPFIR DENT</span><span class="logo-sub">Стоматология в
+                Астане</span></span>
+          </a>
+          <p>Стоматологическая клиника полного цикла в Астане. Ваша улыбка — наша лучшая работа.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a href="#services">Терапия</a></li>
+            <li><a href="#services">Хирургия</a></li>
+            <li><a href="#services">Имплантация</a></li>
+            <li><a href="#services">Ортодонтия</a></li>
+            <li><a href="#services">Эстетика</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Клиника</h4>
+          <ul>
+            <li><a href="#doctors">Наша команда</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#payment">Способы оплаты</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="https://wa.me/77757823016" target="_blank" rel="noopener">+7 775 782 30 16</a></li>
+            <li><a href="https://www.instagram.com/sapfirdent.astana/" target="_blank"
+                rel="noopener">@sapfirdent.astana</a></li>
+            <li><a href="#contacts">Проспект Туран, 55, Астана</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2026 Sapfir Dent. Все права защищены.</span>
+        <span class="footer-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          Лицензированная клиника
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta">
+    <a href="https://wa.me/77757823016" class="btn btn-primary" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+      Записаться на прием
+    </a>
+  </div>
+
+  <script>
+    // DATA 
+    let doctors = [
+      { name: 'Баглан Турапбекович', spec: 'Стоматолог-хирург, ортопед', exp: '15+ лет', cats: 'Хирургия, протезирование', img: 'баглан.jpg' },
+      { name: 'Жанибек Аркенович', spec: 'Терапевт, хирург, ортопед', exp: '15+ лет', cats: 'Терапия, эндодонтия, протезирование', img: 'жанибек.jpg' },
+      { name: 'Алмас Алибекович', spec: 'Хирург, имплантолог, ЧЛХ', exp: '14+ лет', cats: 'Имплантация, All-on-4/6', img: 'алмас.jpg' },
+      { name: 'Владислав Сергеевич', spec: 'Хирург, имплантолог, ЧЛХ', exp: '9+ лет', cats: 'Имплантация, костная пластика', img: 'владислав.jpeg' },
+      { name: 'Абубакир Ерланович', spec: 'Хирург, имплантолог, ортопед', exp: '6+ лет', cats: 'Хирургия, протезирование', img: 'абубакир.jpg' },
+      { name: 'Абылай Нуржанович', spec: 'Терапевт, хирург, ортопед', exp: '5+ лет', cats: 'Терапия, эндодонтия', img: 'абылай.jpg' },
+      { name: 'Камила Сакеновна', spec: 'Ортодонт', exp: '10+ лет', cats: 'Брекеты, элайнеры Invisalign', img: 'kamila.jpg' },
+      { name: 'Дарын Мадиханович', spec: 'Стоматолог-терапевт', exp: 'Лечение взрослых и детей', cats: 'Терапия, реставрация', img: 'дарын.jpg' },
+    ];
+
+    let currentSlide = 0;
+
+    // BEFORE / AFTER GALLERY
+    let baItems = [
+      { before: 'result/before1.jpg', after: 'result/after1.jpg', caption: 'Ортодонтия' },
+      { before: 'result/before2.jpg', after: 'result/after2.jpg', caption: 'Имплантация' },
+      { before: 'result/before3.jpg', after: 'result/after3.jpg', caption: 'Протезирование' },
+      { before: 'result/before4.jpg', after: 'result/aftere4.jpg', caption: 'Имплантация' },
+      { before: 'result/before5.jpg', after: 'result/after5.jpg', caption: 'Протезирование' },
+    ];
+
+    function buildBaGrid() {
+      const grid = document.getElementById('baGrid');
+      if (!grid) return;
+      grid.innerHTML = baItems.map((it, i) => `
+    <div class="ba-card">
+      <div class="ba-slider" data-index="${i}">
+        <img class="ba-img ba-after" src="${it.after}" alt="После — ${it.caption}" draggable="false">
+        <img class="ba-img ba-before" src="${it.before}" alt="До — ${it.caption}" draggable="false">
+        <span class="ba-tag ba-tag-before">До</span>
+        <span class="ba-tag ba-tag-after">После</span>
+        <div class="ba-handle">
+          <span class="ba-handle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7L3 12l5 5M16 7l5 5-5 5"/></svg>
+          </span>
+        </div>
+      </div>
+      <div class="ba-caption">${it.caption}</div>
+    </div>
+  `).join('');
+      grid.querySelectorAll('.ba-slider').forEach(initBaSlider);
+    }
+
+    function initBaSlider(slider) {
+      const before = slider.querySelector('.ba-before');
+      const handle = slider.querySelector('.ba-handle');
+      let dragging = false;
+
+      function setPos(clientX) {
+        const rect = slider.getBoundingClientRect();
+        let pct = ((clientX - rect.left) / rect.width) * 100;
+        pct = Math.max(2, Math.min(98, pct));
+        before.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        handle.style.left = pct + '%';
+      }
+
+      slider.addEventListener('pointerdown', (e) => {
+        dragging = true;
+        slider.classList.add('dragging');
+        slider.setPointerCapture(e.pointerId);
+        setPos(e.clientX);
+      });
+      slider.addEventListener('pointermove', (e) => { if (dragging) setPos(e.clientX); });
+      slider.addEventListener('pointerup', () => { dragging = false; slider.classList.remove('dragging'); });
+      slider.addEventListener('pointercancel', () => { dragging = false; slider.classList.remove('dragging'); });
+    }
+
+    function getVisible() {
+      return window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
+    }
+
+    function buildCards() {
+      const track = document.getElementById('doctorsTrack');
+      track.innerHTML = doctors.map((d, i) => `
+    <div class="doctor-card">
+      <div class="doctor-photo">
+        <img src="${d.img}" alt="${d.name}" loading="lazy">
+      </div>
+      <div class="doctor-info">
+        <span class="doctor-badge">Врач #${i + 1}</span>
+        <div class="doctor-name">${d.name}</div>
+        <div class="doctor-spec">${d.spec}</div>
+        <div class="doctor-facts">
+          <span class="dfact dfact-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3L22 9l-5.5 4.6 1.7 7L12 17l-6.2 3.6 1.7-7L2 9l7.1-.7L12 2z"/></svg> ${d.exp}</span>
+          <span class="dfact dfact-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> ${d.cats}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+      buildDots();
+      slideTo(0);
+    }
+
+    function buildDots() {
+      const wrap = document.getElementById('doctorDots');
+      const vis = getVisible();
+      const total = Math.max(1, doctors.length - vis + 1);
+      wrap.innerHTML = Array.from({ length: total }, (_, i) =>
+        `<span class="dnav-dot${i === currentSlide ? ' active' : ''}" data-i="${i}"></span>`
+      ).join('');
+      wrap.querySelectorAll('.dnav-dot').forEach(d =>
+        d.addEventListener('click', () => slideTo(+d.dataset.i))
+      );
+    }
+
+    function slideTo(n) {
+      const vis = getVisible();
+      const max = Math.max(0, doctors.length - vis);
+      currentSlide = Math.max(0, Math.min(n, max));
+      const cardW = 340 + 24;
+      document.getElementById('doctorsTrack').style.transform = `translateX(-${currentSlide * cardW}px)`;
+      document.querySelectorAll('.dnav-dot').forEach((d, i) =>
+        d.classList.toggle('active', i === currentSlide)
+      );
+    }
+
+    document.getElementById('nextDoc').addEventListener('click', () => slideTo(currentSlide + 1));
+    document.getElementById('prevDoc').addEventListener('click', () => slideTo(currentSlide - 1));
+    window.addEventListener('resize', () => { buildDots(); slideTo(Math.min(currentSlide, Math.max(0, doctors.length - getVisible()))); });
+
+    document.querySelectorAll('.stab').forEach(btn =>
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.stab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.services-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      })
+    );
+
+    function closeDrawer() { document.getElementById('navDrawer').classList.remove('open'); }
+    document.getElementById('burgerBtn').addEventListener('click', () =>
+      document.getElementById('navDrawer').classList.toggle('open')
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    buildCards();
+    buildBaGrid();
+  </script>
+</body>
+
+</html>
